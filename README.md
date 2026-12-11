@@ -21,7 +21,7 @@ A Python-based experimental project exploring Wi-Fi drone control, MediaPipe han
 | :--- | :--- | :--- |
 | Basic Drone Control (hover.py, test_tello.py) | Tested | Verified Wi-Fi connection, takeoff, hover, and landing on hardware. |
 | Hand & Gesture Recognition (hand_test.py, gesture_test.py) | Tested | Verified independently using a laptop webcam and MediaPipe. |
-| Gesture-Controlled Flight (gesture_tello.py) | Pending | Code integration complete; live flight validation paused due to missing drone battery. |
+| Gesture-Controlled Flight (gesture_tello.py) | Tested | Code integration complete; live flight validation done. |
 | IMU & Live Telemetry | Planned | Future work to log pitch, roll, yaw, and acceleration over UDP. |
 
 ## Setup & Usage
